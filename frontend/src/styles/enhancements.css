@@ -1,0 +1,509 @@
+/* ========================================================================== */
+/* Final UI refinements: top navigation, gallery, after-care and reports.      */
+/* Loaded after app.css so these rules can extend the existing app shell.      */
+/* ========================================================================== */
+
+/* -------------------------------------------------------------------------- */
+/* Persistent top navigation                                                  */
+/* -------------------------------------------------------------------------- */
+.topbar {
+  flex-wrap: wrap;
+  gap: 0.35rem 1rem;
+  padding-top: 0.35rem;
+  padding-bottom: 0.35rem;
+}
+
+.topbar-row {
+  display: flex;
+  flex: 1 1 320px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.top-nav {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.15rem;
+  min-width: 0;
+}
+
+.top-nav-link {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  min-height: 34px;
+  padding: 0.35rem 0.7rem;
+  border-radius: var(--radius-pill, 999px);
+  color: var(--muted);
+  font-size: 0.82rem;
+  font-weight: 700;
+  white-space: nowrap;
+  text-decoration: none;
+  transition: background var(--transition), color var(--transition), box-shadow var(--transition);
+  animation: fade-in 0.35s ease both;
+}
+
+.top-nav-link:hover {
+  background: var(--green-50);
+  color: var(--green-700);
+  text-decoration: none;
+}
+
+.top-nav-link.active {
+  background: var(--green-600);
+  color: #fff;
+  box-shadow: 0 4px 12px rgba(22, 163, 74, 0.25);
+}
+
+.top-nav-link:focus-visible {
+  outline: 2px solid var(--green-600);
+  outline-offset: 2px;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Live weather card                                                          */
+/* -------------------------------------------------------------------------- */
+.weather-card-header {
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.weather-clock {
+  display: block;
+  flex: 0 0 auto;
+  padding: 0.35rem 0.6rem;
+  border: 1px solid var(--green-100);
+  border-radius: var(--radius-sm);
+  background: var(--green-50);
+  color: var(--green-900);
+  font-size: 0.74rem;
+  line-height: 1.45;
+  text-align: right;
+}
+
+.weather-clock strong {
+  font-variant-numeric: tabular-nums;
+  font-size: 0.9rem;
+}
+
+.weather-search .filter-input-wrap {
+  flex: 1 1 220px;
+}
+
+.weather-error {
+  margin-top: 0.75rem;
+}
+
+.weather-current-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  padding: 0.9rem 0;
+  border-top: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+}
+
+.weather-place {
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+  color: var(--green-900);
+  font-weight: 700;
+}
+
+.weather-place svg {
+  color: var(--green-600);
+}
+
+.weather-condition {
+  padding: 0.3rem 0.7rem;
+  border-radius: var(--radius-pill, 999px);
+  background: var(--green-50);
+  color: var(--green-700);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.weather-metric-main {
+  border-color: #bbf7d0;
+  background: linear-gradient(150deg, #f0fdf4, #ecfccb);
+}
+
+.weather-metric {
+  flex-direction: row;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.weather-metric-icon {
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  border-radius: 10px;
+  background: var(--white);
+  color: var(--green-600);
+}
+
+.weather-metric > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+}
+
+.weather-metric > div span {
+  color: var(--muted);
+  font-size: 0.72rem;
+}
+
+.weather-metric > div strong {
+  color: var(--green-900);
+  font-size: 1.05rem;
+}
+
+.weather-forecast-grid {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 0.5rem;
+}
+
+.weather-forecast-grid .forecast-day {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.25rem;
+  min-width: 0;
+  padding: 0.7rem 0.3rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fbfefc;
+  text-align: center;
+}
+
+.forecast-date {
+  color: var(--green-900);
+  font-size: 0.72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+}
+
+.weather-forecast-grid .forecast-day svg {
+  color: var(--green-600);
+}
+
+.forecast-condition {
+  overflow: hidden;
+  max-width: 100%;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.weather-forecast-grid .forecast-temps {
+  color: var(--green-900);
+  font-size: 0.78rem;
+  font-weight: 700;
+}
+
+.weather-forecast-grid .forecast-rain {
+  color: #0369a1;
+  font-size: 0.68rem;
+}
+
+.weather-credit {
+  margin-top: 0.9rem;
+}
+
+/* -------------------------------------------------------------------------- */
+/* General after-detection care                                               */
+/* -------------------------------------------------------------------------- */
+.treatment-general {
+  overflow: hidden;
+  animation: fade-up 0.45s ease both;
+}
+
+.treatment-general .card-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.75rem;
+}
+
+.treatment-leaf {
+  flex: 0 0 auto;
+  color: var(--green-500);
+}
+
+.treatment-general-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+.treatment-block {
+  min-width: 0;
+  padding: 0.9rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  background: #fbfefc;
+}
+
+.treatment-block h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+  margin-bottom: 0.55rem;
+  color: var(--green-900);
+  font-size: 0.92rem;
+}
+
+.treatment-block h3 svg {
+  color: var(--green-600);
+}
+
+.treatment-general.compact .treatment-block {
+  padding: 0.7rem;
+}
+
+.treatment-general.compact .treatment-block .info-list {
+  gap: 0.35rem;
+}
+
+.treatment-general.compact .treatment-block .info-list li {
+  font-size: 0.8rem;
+}
+
+.treatment-safety {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.55rem;
+  margin: 0 1.35rem 1.35rem;
+  padding: 0.75rem 0.9rem;
+  border-left: 4px solid #f59e0b;
+  border-radius: var(--radius-sm);
+  background: #fffbeb;
+  color: #78350f;
+  font-size: 0.82rem;
+  line-height: 1.5;
+}
+
+.treatment-safety svg {
+  flex: 0 0 auto;
+  margin-top: 1px;
+  color: #b45309;
+}
+
+.treatment-safety p {
+  margin: 0;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Leaf gallery refinements                                                   */
+/* -------------------------------------------------------------------------- */
+.gallery-image-wrap,
+.gallery-card .gallery-image-button {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  overflow: hidden;
+  background: var(--green-50);
+}
+
+.gallery-image-wrap img,
+.gallery-card .gallery-image-button img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 300ms ease;
+}
+
+.gallery-card:hover .gallery-image-wrap img,
+.gallery-card:hover .gallery-image-button img {
+  transform: scale(1.05);
+}
+
+.gallery-card figcaption {
+  padding: 0.85rem 1rem 1rem;
+  color: var(--green-900);
+  font-size: 0.96rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.gallery-credits {
+  margin-top: 1.5rem;
+}
+
+.gallery-credits h2 {
+  margin-bottom: 0.4rem;
+  font-size: 1rem;
+  color: var(--green-900);
+}
+
+.gallery-credits p {
+  font-size: 0.86rem;
+}
+
+.gallery-credits a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  font-weight: 700;
+}
+
+.gallery-preview-strip {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem;
+  width: 100%;
+  margin: 0.25rem 0 0.4rem;
+}
+
+.gallery-preview-strip figure {
+  min-width: 0;
+  margin: 0;
+  padding: 0.35rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  background: var(--white);
+}
+
+.gallery-preview-strip img {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-preview-strip figcaption {
+  margin-top: 0.3rem;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.68rem;
+  line-height: 1.3;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Report table refinements                                                   */
+/* -------------------------------------------------------------------------- */
+.report-table {
+  min-width: 1120px;
+}
+
+.report-table-image {
+  display: block;
+  width: 62px;
+  height: 44px;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  object-fit: cover;
+  background: var(--green-50);
+}
+
+.report-treatment {
+  display: -webkit-box;
+  max-width: 260px;
+  overflow: hidden;
+  color: var(--muted);
+  font-size: 0.78rem;
+  line-height: 1.4;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+/* -------------------------------------------------------------------------- */
+/* Responsive refinements                                                     */
+/* -------------------------------------------------------------------------- */
+@media (max-width: 1180px) {
+  .topbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .topbar-row {
+    flex: 0 0 auto;
+  }
+
+  .top-nav {
+    justify-content: center;
+    padding-top: 0.35rem;
+    border-top: 1px solid var(--border);
+  }
+}
+
+@media (max-width: 900px) {
+  .treatment-general-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .treatment-general-grid,
+  .gallery-preview-strip {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .weather-forecast-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .weather-clock {
+    text-align: left;
+  }
+
+  .gallery-preview-strip figure {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+  }
+
+  .gallery-preview-strip img {
+    width: 64px;
+    flex: 0 0 64px;
+  }
+
+  .gallery-preview-strip figcaption {
+    margin-top: 0;
+    white-space: normal;
+  }
+}
+
+@media (max-width: 480px) {
+  .top-nav {
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+    overflow-x: auto;
+    padding-bottom: 0.2rem;
+    scrollbar-width: thin;
+  }
+
+  .top-nav-link {
+    min-height: 32px;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.78rem;
+  }
+
+  .treatment-safety {
+    margin: 0 0.9rem 0.9rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .top-nav-link,
+  .treatment-general,
+  .gallery-card,
+  .gallery-image-wrap img,
+  .gallery-card .gallery-image-button img {
+    animation: none !important;
+    transition: none !important;
+  }
+}

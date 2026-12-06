@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Healthy leaf — reference illustration</title>
+  <desc id="desc">A stylised green tomato leaf with even colour and no spots. Reference illustration — not a photograph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f0fdf4"/>
+      <stop offset="1" stop-color="#d7f2dd"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#7ccf57"/>
+      <stop offset="0.55" stop-color="#4caf50"/>
+      <stop offset="1" stop-color="#2e7d32"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <g opacity="0.5" fill="#bbf7d0">
+    <circle cx="58" cy="62" r="16"/><circle cx="342" cy="72" r="12"/><circle cx="66" cy="228" r="9"/><circle cx="338" cy="222" r="15"/>
+  </g>
+  <path d="M200 24 C124 66 74 136 98 208 C118 260 200 274 200 274 C200 274 282 260 302 208 C326 136 276 66 200 24 Z" fill="url(#leaf)" stroke="#1b5e20" stroke-width="3"/>
+  <path d="M200 40 C197 110 199 192 200 264" fill="none" stroke="#d9f2d2" stroke-width="3.5" opacity="0.85"/>
+  <g fill="none" stroke="#d9f2d2" stroke-width="2.4" opacity="0.8">
+    <path d="M199 88 C166 80 140 64 120 46"/><path d="M200 120 C164 114 134 98 112 76"/>
+    <path d="M200 152 C166 150 138 138 116 118"/><path d="M200 184 C170 186 144 176 126 160"/>
+    <path d="M200 216 C180 218 164 212 152 202"/>
+    <path d="M201 88 C234 80 260 64 280 46"/><path d="M200 120 C236 114 266 98 288 76"/>
+    <path d="M200 152 C234 150 262 138 284 118"/><path d="M200 184 C230 186 256 176 274 160"/>
+    <path d="M200 216 C220 218 236 212 248 202"/>
+  </g>
+  <g fill="#ffffff" opacity="0.16">
+    <ellipse cx="164" cy="96" rx="18" ry="32" transform="rotate(24 164 96)"/>
+    <ellipse cx="238" cy="140" rx="16" ry="28" transform="rotate(-20 238 140)"/>
+  </g>
+  <rect x="0" y="264" width="400" height="36" fill="#14532d" opacity="0.92"/>
+  <text x="200" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Reference illustration — not a photograph</text>
+</svg>

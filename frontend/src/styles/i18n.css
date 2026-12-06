@@ -1,0 +1,293 @@
+/* TomatoCare AI: language switch, voice assistant and About Us styling. */
+
+.language-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
+  padding: 0.18rem;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-pill);
+  background: var(--white);
+}
+
+.language-switch button {
+  min-width: 42px;
+  padding: 0.3rem 0.65rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  color: var(--muted);
+  font-size: 0.78rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: background var(--transition), color var(--transition);
+}
+
+.language-switch button:hover {
+  color: var(--green-700);
+  background: var(--green-50);
+}
+
+.language-switch button.active {
+  background: var(--green-600);
+  color: var(--white);
+  box-shadow: 0 3px 10px rgba(22, 163, 74, 0.24);
+}
+
+html[lang='kn'] body,
+html[lang='kn'] .btn,
+html[lang='kn'] .input,
+html[lang='kn'] .select,
+html[lang='kn'] .textarea {
+  font-family: 'Noto Sans Kannada', 'Nanjunda', 'Inter', system-ui, sans-serif;
+}
+
+html[lang='kn'] h1,
+html[lang='kn'] h2,
+html[lang='kn'] h3,
+html[lang='kn'] h4 {
+  letter-spacing: 0;
+}
+
+.voice-card {
+  margin-top: 1.25rem;
+  padding: 1rem 1.15rem;
+  border-color: var(--green-100);
+  background: linear-gradient(140deg, var(--green-50), var(--white));
+}
+
+.voice-card-compact {
+  margin-top: 0.5rem;
+}
+
+.voice-card-head {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  margin-bottom: 0.85rem;
+}
+
+.voice-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  border-radius: 12px;
+  background: var(--green-600);
+  color: var(--white);
+}
+
+.voice-card h3 {
+  font-size: 1rem;
+}
+
+.voice-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.voice-error {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.35rem;
+  margin-top: 0.7rem;
+  color: var(--amber);
+}
+
+/* About Us --------------------------------------------------------------- */
+.about-page {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+.about-hero-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  border-color: var(--green-100);
+  background: linear-gradient(125deg, var(--green-50), var(--white));
+}
+
+.about-hero-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 68px;
+  height: 68px;
+  flex: 0 0 auto;
+  border-radius: 20px;
+  background: var(--green-600);
+  color: var(--white);
+  box-shadow: var(--shadow);
+}
+
+.about-hero-card h2 {
+  margin-bottom: 0.5rem;
+}
+
+.about-hero-card p {
+  color: var(--muted);
+  max-width: 90ch;
+}
+
+.about-section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.about-feature-grid {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
+.about-feature {
+  padding: 1.35rem;
+}
+
+.about-feature h3 {
+  margin-bottom: 0.5rem;
+  font-size: 1.05rem;
+}
+
+.about-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  margin-bottom: 0.8rem;
+  border-radius: 13px;
+  background: var(--green-100);
+  color: var(--green-700);
+}
+
+.about-two-col {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+}
+
+.about-check-list,
+.about-built-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.about-check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  color: var(--ink);
+  font-size: 0.9rem;
+}
+
+.about-check-list svg {
+  flex: 0 0 auto;
+  margin-top: 0.15rem;
+  color: var(--green-600);
+}
+
+.about-built-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+}
+
+.about-built-list .about-icon {
+  width: 36px;
+  height: 36px;
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+.about-built-list strong {
+  color: var(--green-900);
+}
+
+.about-future-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-color: var(--green-100);
+  background: var(--white);
+}
+
+.about-future-card h2 {
+  margin-bottom: 0.45rem;
+}
+
+.about-future-card p {
+  color: var(--muted);
+  max-width: 90ch;
+}
+
+.about-faq-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.85rem;
+}
+
+.about-faq {
+  padding: 0;
+}
+
+.about-faq summary {
+  padding: 1rem 1.15rem;
+  color: var(--green-900);
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.about-faq p {
+  padding: 0 1.15rem 1rem;
+}
+
+.about-cta {
+  border-radius: var(--radius-lg);
+}
+
+.about-contact-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.4rem;
+}
+
+@media (max-width: 900px) {
+  .about-feature-grid,
+  .about-two-col,
+  .about-faq-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+@media (max-width: 640px) {
+  .language-switch button {
+    min-width: 36px;
+    padding: 0.3rem 0.45rem;
+    font-size: 0.72rem;
+  }
+
+  .about-hero-card,
+  .about-future-card {
+    padding: 1rem;
+  }
+
+  .about-hero-icon {
+    width: 54px;
+    height: 54px;
+  }
+
+  .voice-actions .btn {
+    flex: 1 1 130px;
+  }
+}

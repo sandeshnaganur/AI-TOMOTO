@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Environment / secrets
+.env
+backend/.env
+frontend/.env
+
+# Uploads and model weights (never commit trained weights or farmer photos)
+backend/uploads/
+backend/models/*.keras
+backend/models/*.h5
+backend/models/*.pb
+backend/models/*.tflite
+backend/models/*.weights.h5
+
+# Node / Vite
+node_modules/
+dist/
+.vite/
+npm-debug.log*
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

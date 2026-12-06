@@ -1,0 +1,8 @@
+# Optional ML runtime — install this AFTER requirements.txt:
+#   pip install -r requirements-model.txt
+#
+# Use Python 3.11 or 3.12 for a stable TensorFlow installation. Training and
+# evaluation scripts import TensorFlow lazily so py_compile works without it.
+tensorflow>=2.16,<2.20
+matplotlib>=3.8
+numpy>=1.26

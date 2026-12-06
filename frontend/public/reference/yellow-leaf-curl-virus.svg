@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-labelledby="title desc">
+  <title id="title">Yellow leaf curl virus — reference illustration</title>
+  <desc id="desc">A stylised yellow, curled and stunted tomato leaf. Reference illustration — not a photograph.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fffce8"/>
+      <stop offset="1" stop-color="#eaf3d7"/>
+    </linearGradient>
+    <linearGradient id="leaf" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#fde047"/>
+      <stop offset="0.55" stop-color="#d9e85a"/>
+      <stop offset="1" stop-color="#65a30d"/>
+    </linearGradient>
+  </defs>
+  <rect width="400" height="300" fill="url(#bg)"/>
+  <path d="M198 28 C150 58 118 104 116 160 C114 214 154 252 200 266 C246 252 286 214 284 160 C282 104 250 58 202 28 Z" fill="url(#leaf)" stroke="#4d7c0f" stroke-width="3"/>
+  <path d="M200 42 C196 108 204 188 200 258" fill="none" stroke="#fefce8" stroke-width="3" opacity="0.75"/>
+  <g fill="none" stroke="#fefce8" stroke-width="2" opacity="0.7">
+    <path d="M199 92 C170 82 146 66 130 48"/>
+    <path d="M198 128 C166 120 140 104 122 84"/>
+    <path d="M198 166 C168 162 144 150 126 132"/>
+    <path d="M200 92 C230 84 254 68 270 50"/>
+    <path d="M202 128 C234 120 260 104 278 84"/>
+    <path d="M202 166 C232 162 256 150 274 132"/>
+  </g>
+  <g fill="none" stroke="#65a30d" stroke-width="4" stroke-linecap="round" opacity="0.8">
+    <path d="M122 74 C104 96 100 124 108 146"/>
+    <path d="M278 74 C296 96 300 124 292 146"/>
+    <path d="M138 214 C158 236 178 248 198 254"/>
+    <path d="M262 214 C242 236 222 248 202 254"/>
+  </g>
+  <g fill="#fef08a" opacity="0.85">
+    <circle cx="158" cy="126" r="8"/><circle cx="242" cy="142" r="7"/><circle cx="198" cy="202" r="6"/>
+  </g>
+  <g fill="#365314" opacity="0.7">
+    <circle cx="148" cy="174" r="3"/><circle cx="252" cy="184" r="3"/><circle cx="210" cy="112" r="2.5"/>
+  </g>
+  <rect x="0" y="264" width="400" height="36" fill="#14532d" opacity="0.92"/>
+  <text x="200" y="287" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="600" fill="#ffffff">Reference illustration — not a photograph</text>
+</svg>
